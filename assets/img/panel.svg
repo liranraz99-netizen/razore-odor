@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>צוות מריחים בשטח מדרג עוצמת ריח בסולם 0 עד 6</title><rect width="640" height="360" rx="22" fill="#F7F3F9"/>
+<g fill="#3A2246"><circle cx="120" cy="140" r="16"/><circle cx="200" cy="140" r="16"/><circle cx="280" cy="140" r="16"/></g>
+<g stroke="#3A2246" stroke-width="10" stroke-linecap="round"><line x1="120" y1="165" x2="120" y2="240"/><line x1="200" y1="165" x2="200" y2="240"/><line x1="280" y1="165" x2="280" y2="240"/></g>
+<rect x="360" y="90" width="230" height="200" rx="14" fill="#fff" stroke="#3A2246" stroke-width="3"/>
+<g fill="#5B3A6B"><rect x="385" y="260" width="20" height="8" rx="3"/><rect x="414" y="238" width="20" height="30" rx="3"/><rect x="443" y="216" width="20" height="52" rx="3"/><rect x="472" y="194" width="20" height="74" rx="3"/><rect x="501" y="172" width="20" height="96" rx="3"/><rect x="530" y="150" width="20" height="118" rx="3"/><rect x="559" y="128" width="20" height="140" rx="3"/></g>
+<path d="M390 120 h150" stroke="#D9A441" stroke-width="8" stroke-linecap="round"/><line x1="40" y1="300" x2="600" y2="300" stroke="#3A2246" stroke-width="3"/></svg>

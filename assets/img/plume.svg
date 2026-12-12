@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>מקור ריח, פלומת פיזור ברוח ונקודות קולטים רגישים</title><rect width="640" height="360" rx="22" fill="#F4EFF7"/>
+<rect x="60" y="190" width="120" height="110" fill="#5B3A6B"/><rect x="130" y="110" width="26" height="80" fill="#3A2246"/>
+<path d="M143 105 C 200 70, 260 120, 330 90 S 470 110, 590 80" fill="none" stroke="#D9A441" stroke-width="14" stroke-linecap="round" opacity=".55"/>
+<path d="M143 105 C 210 95, 270 150, 350 130 S 480 160, 590 150" fill="none" stroke="#D9A441" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+<g fill="#EADFF0" stroke="#3A2246" stroke-width="3"><rect x="380" y="210" width="70" height="90"/><rect x="480" y="190" width="90" height="110"/></g>
+<g fill="#5B3A6B"><circle cx="415" cy="190" r="9"/><circle cx="525" cy="170" r="9"/></g>
+<path d="M240 40 h70 M290 28 l20 12 l-20 12" stroke="#3A2246" stroke-width="5" fill="none"/><line x1="30" y1="300" x2="610" y2="300" stroke="#3A2246" stroke-width="3"/></svg>

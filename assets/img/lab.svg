@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>דגימת ריח במקור בשקית ייעודית ובדיקה במעבדה אולפקטומטרית</title><rect width="640" height="360" rx="22" fill="#F4EFF7"/>
+<rect x="70" y="120" width="90" height="180" fill="#5B3A6B"/><rect x="100" y="60" width="30" height="60" fill="#3A2246"/>
+<path d="M160 160 h80" stroke="#3A2246" stroke-width="6"/><ellipse cx="290" cy="170" rx="50" ry="60" fill="#EADFF0" stroke="#3A2246" stroke-width="4"/>
+<path d="M345 170 h60" stroke="#D9A441" stroke-width="6" stroke-dasharray="10 8"/>
+<rect x="410" y="100" width="180" height="150" rx="12" fill="#fff" stroke="#3A2246" stroke-width="3"/><rect x="430" y="125" width="60" height="40" rx="6" fill="#5B3A6B"/>
+<g stroke="#D9A441" stroke-width="5"><line x1="510" y1="135" x2="570" y2="135"/><line x1="510" y1="155" x2="560" y2="155"/></g>
+<g fill="#3A2246"><circle cx="450" cy="215" r="10"/><circle cx="490" cy="215" r="10"/><circle cx="530" cy="215" r="10"/></g></svg>
