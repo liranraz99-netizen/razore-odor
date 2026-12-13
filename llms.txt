@@ -1,0 +1,40 @@
+# סקר ריח ומפגעי ריח
+
+> סקר ריח בשטח, דיגום ריח ואולפקטומטריה, מודל פיזור, ריח ברישוי עסקים ובירור תלונות, לפי נוהל המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
+
+האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
+טלפון: 03-6022210 · דוא״ל: info@razore.co.il
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-odor/): סקר ריח בשטח, דיגום ריח ואולפקטומטריה, מודל פיזור, ריח ברישוי עסקים ובירור תלונות, לפי נוהל המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
+
+## עמודים עיקריים
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-odor/index.html): סקר ריח בשטח, דיגום ריח ואולפקטומטריה, מודל פיזור, ריח ברישוי עסקים ובירור תלונות, לפי נוהל המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
+- [כל השירותים](https://liranraz99-netizen.github.io/razore-odor/services.html): שירותי סקר ריח: צוות מריחים, אולפקטומטריה לפי EN 13725, מודל פיזור, פרק ריח לתסקיר, רישוי עסקים ותוכנית להפחתת ריח.
+- [סקר ריח בשטח](https://liranraz99-netizen.github.io/razore-odor/service-odor-survey.html): סקר ריח סביבתי: צוות מריחים, סולם עוצמה 0 עד 6, תיעוד מטאורולוגי ודוח שמשווה לספי נוהל הגדרת מפגע ריח.
+- [דיגום ריח במקור ואולפקטומטריה](https://liranraz99-netizen.github.io/razore-odor/service-olfactometry.html): דיגום ריח במקור הפליטה ובדיקה אולפקטומטרית לפי EN 13725: יחידות ריח, ספיקה ושטף ריח כבסיס למודל ולתוכנית הפחתה.
+- [מודל פיזור ריח](https://liranraz99-netizen.github.io/razore-odor/service-dispersion.html): מודל פיזור ריח: נתוני פליטה, מטאורולוגיה וטופוגרפיה, מפות ריכוז שעתי ובדיקת עמידה בערכי סעיף 4.5 בנוהל הגדרת מפגע ריח.
+- [פרק ריח לתסקיר ולמסמך סביבתי](https://liranraz99-netizen.github.io/razore-odor/service-eia-odor.html): פרק ריח לתוכנית חדשה או להרחבה: מקורות, חישובי פיזור, השוואה לנוהל והמלצות לתנאים בתוכנית, לפי סעיף 6 בנוהל הגדרת מפגע ריח.
+- [ריח ברישוי עסקים ומטבח מסחרי](https://liranraz99-netizen.github.io/razore-odor/service-business-license.html): ייעוץ ריח לעסקים: מנדפים, ארובות ומתקני טיפול בריח למטבחים מסחריים, מענה לדרישות איכות הסביבה ברישוי עסקים ולתלונות שכנים.
+- [בירור תלונות ריח](https://liranraz99-netizen.github.io/razore-odor/service-complaints.html): בירור תלונות ריח: ריכוז תלונות, יומן ריח, ניתוח רוח, סקר שטח וזיהוי המקור, ודוח שמתאים להגשה לרשות או למשרד להגנת הסביבה.
+- [תוכנית להפחתת ריח](https://liranraz99-netizen.github.io/razore-odor/service-mitigation.html): תוכנית להפחתת ריח: דירוג מקורות, כיסוי ויניקה, אמצעי טיפול בגזים, נוהלי תפעול ובדיקת יעילות לפני ואחרי.
+- [מתקני שפכים, פסולת וחקלאות](https://liranraz99-netizen.github.io/razore-odor/service-wastewater-agri.html): סקר ריח, דיגום ומודל למתקני טיהור שפכים, תחנות מעבר, קומפוסט ומשקי בעלי חיים, לפי הספים שבנוהל ליישוב חקלאי ולשימושים רגישים.
+- [כל החקיקה וההנחיות](https://liranraz99-netizen.github.io/razore-odor/regulations.html): חקיקה והנחיות בריח: נוהל הגדרת מפגע ריח, חוק למניעת מפגעים, חוק אוויר נקי, ערכי סף ורישוי עסקים.
+- [נוהל הגדרת מפגע ריח](https://liranraz99-netizen.github.io/razore-odor/reg-odor-procedure.html): נוהל הגדרת מפגע ריח של המשרד להגנת הסביבה: תחולה, הגדרות, אמות מידה לקביעת מפגע, ערכי סף ושיטות מדידה.
+- [חוק למניעת מפגעים](https://liranraz99-netizen.github.io/razore-odor/reg-hazards-law.html): סעיף 3 לחוק למניעת מפגעים אוסר לגרום לריח חזק או בלתי סביר. מה המשמעות לעסקים, למפעלים ולתושבים, ואיך הנוהל מפרש אותו.
+- [חוק אוויר נקי וצווים](https://liranraz99-netizen.github.io/razore-odor/reg-clean-air.html): כיצד המשרד להגנת הסביבה משתמש בחוק אוויר נקי ובחוק למניעת מפגעים כדי לחייב מפעלים לפעול נגד ריח, ומה כדאי לעשות לפני שמגיעים לצו.
+- [ערכי הסף בנוהל](https://liranraz99-netizen.github.io/razore-odor/reg-thresholds.html): ספי עוצמה לצוות מריחים וערכי ממוצע שעתי במודל פיזור לפי סוג האזור, ושיעור השעות הנדרש למקור קיים ולמקור חדש.
+- [שיטות המדידה](https://liranraz99-netizen.github.io/razore-odor/reg-methods.html): צוות מריחים לפי מדריך המשרד, דיגום בסביבה לפי הנחיות הממונה, דיגום במקור לפי EN 13725 ומודל AERMOD או מודל אחר באישור.
+- [רישוי עסקים וריח](https://liranraz99-netizen.github.io/razore-odor/reg-business-license.html): איך ריח נכנס לרישוי עסקים: המפרט האחיד של המשרד להגנת הסביבה, דרישות הרשות המקומית ומדריך השלטון המקומי.
+- [תכנון ותסקירים](https://liranraz99-netizen.github.io/razore-odor/reg-planning.html): לפי סעיף 6 בנוהל הגדרת מפגע ריח, מתקן חדש או הרחבה נדרשים לחישובי פיזור בתסקיר או במסמך סביבתי. מה כדאי לדעת מראש.
+- [מאמרים](https://liranraz99-netizen.github.io/razore-odor/articles.html): מאמרים על ריח: סקר ריח, יחידת ריח, מפת פיזור, יומן תלונות, מסעדות ואמצעי טיפול.
+- [ערים](https://liranraz99-netizen.github.io/razore-odor/cities.html): סקר ריח ומפגעי ריח בערים בישראל: תל אביב, ירושלים, חיפה, אשדוד, באר שבע ועוד.
+- [שאלות ותשובות](https://liranraz99-netizen.github.io/razore-odor/faq.html): שאלות ותשובות על סקר ריח: מתי ריח הוא מפגע, לאן מדווחים, OU/m³, מודל פיזור, מסעדות ומתקנים חדשים.
+- [אודות](https://liranraz99-netizen.github.io/razore-odor/expert.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
+- [הצעת מחיר](https://liranraz99-netizen.github.io/razore-odor/contact.html): פנייה לרזאור הנדסה וייעוץ: רזאור · סקר ריח ומפגעי ריח. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
+
+## מידע נוסף
+
+- [מפת האתר](https://liranraz99-netizen.github.io/razore-odor/sitemap.xml)
+- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-odor/accessibility.html)
+- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-odor/privacy.html)
