@@ -365,3 +365,5 @@ body{padding-bottom:64px}}
 .placeholder{background:var(--sun-soft);padding:0 .3em;border-radius:4px}
 .related{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}
 .related a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface);text-decoration:none}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
